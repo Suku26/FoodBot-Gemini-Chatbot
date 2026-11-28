@@ -4,7 +4,7 @@ FoodBot is a web-based recipe assistant. You type the ingredients you have (for 
 
 The backend is built with Python Flask and sends each message to the Google Gemini API, with a system prompt that keeps the bot focused on food and cooking.
 
-## Screenshot
+## Screenshots
 
 <p>
   <img src="screenshots/chatbot_img1.png" width="48%">
@@ -54,7 +54,10 @@ foodbot-gemini/
 │   ├── style.css       # Styling
 │   └── script.js       # Chat logic
 └── screenshots/
-    └── chatbot.png
+    └── chatbot_img1.png
+    └── chatbot_img2.png
+    └── chatbot_img3.png
+    └── chatbot_img4.png
 ```
 
 ## Setup
