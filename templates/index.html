@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodBot - Recipe Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="header">
+            <h1>🍲 FoodBot</h1>
+            <p>Your Intelligent Food Recipe Assistant</p>
+            <div class="status">● Online | Ready to suggest delicious recipes</div>
+        </div>
+
+        <div id="chatbox"></div>
+
+        <div class="suggestion-heading">Try these quick options:</div>
+        <div class="suggestions">
+            <button data-msg="Show vegetarian recipes">🥗 Vegetarian</button>
+            <button data-msg="Show non veg recipes">🍗 Non-Veg</button>
+            <button data-msg="I have potato">🥔 Potato</button>
+            <button data-msg="I have chicken">🍗 Chicken</button>
+            <button data-msg="I have egg">🥚 Egg</button>
+            <button data-msg="I have fish">🐟 Fish</button>
+            <button data-msg="Show paneer recipe">🧀 Paneer</button>
+        </div>
+
+        <div class="loading" id="loading">FoodBot is finding recipes... 🍳</div>
+
+        <div class="input-area">
+            <input type="text" id="userInput" placeholder="Enter ingredients or recipe name..." autocomplete="off">
+            <button class="send-btn" id="sendBtn">Send</button>
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
